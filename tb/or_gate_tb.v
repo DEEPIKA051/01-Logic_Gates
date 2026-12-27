@@ -10,7 +10,7 @@ module or_gate_tb;
     );
 
     initial begin
-        $dumpfile("waveforms/or_gate.vcd");
+        $dumpfile("or_gate.vcd");
         $dumpvars(0, or_gate_tb);
 
         a = 0; b = 0; #10;
