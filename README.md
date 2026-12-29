@@ -1,4 +1,3 @@
-Indulo badges, quick summary table, neat formatting, and waveform links anni perfect ga set chesanu. Direct ga copy chesi nee README.md lo paste chesko:
 # 01 - Logic Gates in Verilog HDL
 
 ![Language](https://img.shields.io/badge/HDL-Verilog-blue)
